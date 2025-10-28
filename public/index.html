@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    </link>
+    <title>Word Association Game</title>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1> Word Association Relay Game </h1>
+        <h1>Type a word that comes to your mind based on the previous word you see. <br>
+            Your word will appear for other player! Keep the association flowing~ </h1>
+    </div>
+
+    <div id="container">
+    </div>
+
+    <div class="input">
+        <textarea id="wordInput" placeholder="type in here"></textarea>
+        <button id="sendButton">⇢</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.8.1/socket.io.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

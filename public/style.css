@@ -1,0 +1,99 @@
+body {
+    background-color: white;
+}
+
+@font-face {
+    font-family: 'MyFont';
+    src: url('links/BodoniBook.otf') format('truetype');
+    font-style: normal;
+}
+
+.header {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+h1 {
+    font-family: 'MyFont';
+    font-size: 1rem;
+    font-weight: normal;
+    color: var(--my-color);
+    line-height: 1.2;
+    margin-bottom: 7px;
+}
+
+.input {
+    position: fixed;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+textarea {
+    width: 15%;
+    padding: 0.75%;
+    font-family: 'MyFont';
+    font-size: 1rem;
+    color: var(--my-color);
+    background-color: transparent;
+    border-radius: 20px;
+    border-color: transparent;
+    height: 1.3rem;
+    resize: none;
+    /* no resizing for user */
+    outline: none;
+    /* remove default blue outline */
+    line-height: 1;
+    /* reduce line height to minimize spacing */
+    overflow: hidden;
+    /* hide scrollbars since it's single line input */
+}
+
+textarea:focus {
+    border-color: var(--my-color);
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+
+textarea::placeholder {
+    color: var(--my-color);
+}
+
+
+button {
+    padding: 12px 30px;
+    color: var(--my-color);
+    background-color: transparent;
+    border: none;
+    font-family: 'MyFont';
+    font-size: 2rem;
+}
+
+p {
+    font-family: 'MyFont';
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+
+/* Fade out animation */
+@keyframes fadeOut {
+    0% {
+        opacity: 1;
+    }
+
+    60% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
